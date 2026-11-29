@@ -100,10 +100,10 @@
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T16:02:30Z",
-                "open_issues": 2024,
+                "open_issues": 2025,
                 "owner": "google-research",
                 "repo": "google-research",
-                "stars": 39576,
+                "stars": 39590,
                 "topics": [
                   "ai",
                   "machine-learning",
@@ -450,7 +450,7 @@
             "open_issues": 7,
             "owner": "OpenMined",
             "repo": "PySyft",
-            "stars": 10064,
+            "stars": 10063,
             "topics": [
               "cryptography",
               "deep-learning",
@@ -481,7 +481,7 @@
             "open_issues": 20,
             "owner": "FederatedAI",
             "repo": "FATE",
-            "stars": 6111,
+            "stars": 6110,
             "topics": [
               "algorithm",
               "fate",
@@ -588,7 +588,7 @@
             "open_issues": 7,
             "owner": "OpenMined",
             "repo": "PySyft",
-            "stars": 10064,
+            "stars": 10063,
             "topics": [
               "cryptography",
               "deep-learning",
@@ -650,10 +650,10 @@
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T16:02:30Z",
-            "open_issues": 2024,
+            "open_issues": 2025,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39576,
+            "stars": 39590,
             "topics": [
               "ai",
               "machine-learning",
@@ -821,7 +821,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:38:12.982Z",
+    "last_updated": "2026-11-29T17:57:44.080Z",
     "original_repository_info": {
       "archived": false,
       "description": ":books: :eyeglasses: A collection of research papers, codes, tutorials and blogs on Federated Computing/Learning.",
