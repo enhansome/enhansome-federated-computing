@@ -100,10 +100,10 @@
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
                 "last_commit": "2026-12-31T22:00:05Z",
-                "open_issues": 2058,
+                "open_issues": 2065,
                 "owner": "google-research",
                 "repo": "google-research",
-                "stars": 39985,
+                "stars": 39994,
                 "topics": [
                   "ai",
                   "machine-learning",
@@ -447,7 +447,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-12-30T00:58:35Z",
-            "open_issues": 13,
+            "open_issues": 15,
             "owner": "OpenMined",
             "repo": "PySyft",
             "stars": 10072,
@@ -585,7 +585,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-12-30T00:58:35Z",
-            "open_issues": 13,
+            "open_issues": 15,
             "owner": "OpenMined",
             "repo": "PySyft",
             "stars": 10072,
@@ -650,10 +650,10 @@
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
             "last_commit": "2026-12-31T22:00:05Z",
-            "open_issues": 2058,
+            "open_issues": 2065,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39985,
+            "stars": 39994,
             "topics": [
               "ai",
               "machine-learning",
@@ -821,7 +821,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2027-01-01T17:36:55.257Z",
+    "last_updated": "2027-01-02T16:26:32.365Z",
     "original_repository_info": {
       "archived": false,
       "description": ":books: :eyeglasses: A collection of research papers, codes, tutorials and blogs on Federated Computing/Learning.",
